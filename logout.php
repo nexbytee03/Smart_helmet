@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../common/auth.php';require_post();$_SESSION=[];session_destroy();setcookie(session_name(),'', ['expires'=>time()-3600,'path'=>'/','httponly'=>true,'samesite'=>'Lax']);redirect('/');
