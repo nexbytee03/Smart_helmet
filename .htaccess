@@ -1,0 +1,8 @@
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^(?:config|common|database|docs|tests|tools|ai_service|firmware|private|deployment-examples|datasets)(?:/|$) - [F,L]
+RewriteRule (^|/)\. - [F,L]
+RewriteRule \.(?:sql|py|md|log|json|pdf|pptx)$ - [F,L,NC]
+RewriteRule ^api/readings$ api/receive_data.php [L]
+RewriteRule ^api/demo$ api/demo.php [L]

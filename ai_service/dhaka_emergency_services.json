@@ -1,0 +1,532 @@
+[
+  {
+    "institution_id": "DHK-EVERCARE",
+    "name": "Evercare Hospital Dhaka",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Bashundhara",
+    "address": "Plot 81, Block E, Bashundhara R/A, Dhaka 1229, Bangladesh",
+    "latitude": 23.8101005,
+    "longitude": 90.4316745,
+    "service_types": [
+      "emergency_hospital",
+      "ambulance",
+      "trauma_care"
+    ],
+    "contacts": [
+      {
+        "label": "Hospital hotline",
+        "phone": "10678",
+        "source_url": "https://www.evercarebd.com/en/dhaka/specialities/accident-emergency"
+      },
+      {
+        "label": "Ambulance",
+        "phone": "01714090000",
+        "source_url": "https://www.evercarebd.com/en/dhaka/specialities/accident-emergency"
+      }
+    ],
+    "description": "Emergency department with trauma care and equipped ambulance services.",
+    "source_url": "https://www.evercarebd.com/en/dhaka/specialities/accident-emergency",
+    "last_verified": "2026-10-18",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "DHK-SQUARE",
+    "name": "Square Hospitals Ltd. — Panthapath",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "West Panthapath",
+    "address": "18/F, Bir Uttam Qazi Nuruzzaman Sarak, West Panthapath, Dhaka 1205, Bangladesh",
+    "latitude": null,
+    "longitude": null,
+    "service_types": [
+      "emergency_hospital",
+      "ambulance",
+      "trauma_care"
+    ],
+    "contacts": [
+      {
+        "label": "Hospital hotline; ask for emergency services",
+        "phone": "10616",
+        "source_url": "https://squarehospital.com/page/11/square-emergency-centre"
+      }
+    ],
+    "description": "Emergency department, trauma team and ambulance services at the main hospital.",
+    "source_url": "https://squarehospital.com/page/11/square-emergency-centre",
+    "last_verified": "2026-10-18",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-102",
+    "name": "Bangladesh Fire Service and Civil Defence control room",
+    "record_kind": "dispatch",
+    "city": null,
+    "coverage": "Bangladesh",
+    "area": null,
+    "address": null,
+    "latitude": null,
+    "longitude": null,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Fire Service hotline",
+        "phone": "102",
+        "source_url": "https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89"
+      },
+      {
+        "label": "Control room alternate",
+        "phone": "02223355555",
+        "source_url": "https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89"
+      }
+    ],
+    "description": "Fire-service emergency contact through the Dhaka central control room; not a local station location.",
+    "source_url": "https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89",
+    "last_verified": "2026-10-18",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-NATIONAL-999",
+    "name": "Bangladesh National Emergency Service",
+    "record_kind": "dispatch",
+    "city": null,
+    "coverage": "Bangladesh",
+    "area": null,
+    "address": null,
+    "latitude": null,
+    "longitude": null,
+    "service_types": [
+      "emergency_dispatch"
+    ],
+    "contacts": [
+      {
+        "label": "National emergency hotline",
+        "phone": "999",
+        "source_url": "https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89"
+      }
+    ],
+    "description": "National contact for police, fire-service and ambulance assistance; not a hospital location.",
+    "source_url": "https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89",
+    "last_verified": "2026-10-18",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-BARIDHARA",
+    "name": "Baridhara Fire Service and Civil Defence Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Baridhara",
+    "address": "Baridhara, Dhaka",
+    "latitude": 23.797958333333334,
+    "longitude": 90.4240638888889,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [],
+    "description": "Fire station listed in the Power Grid Bangladesh emergency services annex.",
+    "source_url": "https://erp.powergrid.gov.bd/file/public/eyJpdiI6InpzaGFqay9vYVRUN2RQOVUyYnVBZXc9PSIsInZhbHVlIjoieGxGTldLRjBKditJbHlDbkNHN0FVRTc1N1p0YitoblYvOXEzVmhETlp5dz0iLCJtYWMiOiI5ZGE1NzAwZWM4ODdkMGY1YjEwYmZiMmM3YWJlZjc3MTI4Y2MwODI1MmExODIwNTRiODBkNDhjODIzMDEzYzVjIiwidGFnIjoiIn0%3D/CESMP%20p-2#page=175",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-KURMITOLA",
+    "name": "Kurmitola Fire Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Kurmitola",
+    "address": "Kurmitola, Dhaka",
+    "latitude": 23.826419444444443,
+    "longitude": 90.40496666666667,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Listed station phone",
+        "phone": "01730002232",
+        "source_url": "https://erp.powergrid.gov.bd/file/public/eyJpdiI6InpzaGFqay9vYVRUN2RQOVUyYnVBZXc9PSIsInZhbHVlIjoieGxGTldLRjBKditJbHlDbkNHN0FVRTc1N1p0YitoblYvOXEzVmhETlp5dz0iLCJtYWMiOiI5ZGE1NzAwZWM4ODdkMGY1YjEwYmZiMmM3YWJlZjc3MTI4Y2MwODI1MmExODIwNTRiODBkNDhjODIzMDEzYzVjIiwidGFnIjoiIn0%3D/CESMP%20p-2#page=175"
+      }
+    ],
+    "description": "Fire station listed in the Power Grid Bangladesh emergency services annex.",
+    "source_url": "https://erp.powergrid.gov.bd/file/public/eyJpdiI6InpzaGFqay9vYVRUN2RQOVUyYnVBZXc9PSIsInZhbHVlIjoieGxGTldLRjBKditJbHlDbkNHN0FVRTc1N1p0YitoblYvOXEzVmhETlp5dz0iLCJtYWMiOiI5ZGE1NzAwZWM4ODdkMGY1YjEwYmZiMmM3YWJlZjc3MTI4Y2MwODI1MmExODIwNTRiODBkNDhjODIzMDEzYzVjIiwidGFnIjoiIn0%3D/CESMP%20p-2#page=175",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-DHAKA-NIBPS",
+    "name": "National Institute of Burn and Plastic Surgery, Dhaka",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Shahbag",
+    "address": "63 AHM Kamruzzaman Sarani, Dhaka",
+    "latitude": 23.72461427411,
+    "longitude": 90.401244884658,
+    "service_types": [
+      "burn_care"
+    ],
+    "contacts": [
+      {
+        "label": "Official facility contact",
+        "phone": "01701248060",
+        "source_url": "https://hris.mohfw.gov.bd/public/facility-registry/facilities/24589/profile?tab=detailed-information"
+      }
+    ],
+    "description": "Government specialized burn and plastic surgery hospital listed in the DGHS facility registry.",
+    "source_url": "https://hris.mohfw.gov.bd/public/facility-registry/facilities/24589/profile?tab=detailed-information",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-SIDDIQUE",
+    "name": "Siddique Bazar Fire Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Siddique Bazar",
+    "address": "Siddique Bazar, Dhaka",
+    "latitude": 23.7227188,
+    "longitude": 90.4063208,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Station number listed by Dhaka Fire Service",
+        "phone": "01730002220",
+        "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1"
+      }
+    ],
+    "description": "Listed by Dhaka Fire Service. Map position: https://www.openstreetmap.org/way/234114776",
+    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-POSTOGOLA",
+    "name": "Postogola Fire Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Postogola",
+    "address": "Postogola, Dhaka",
+    "latitude": 23.69141,
+    "longitude": 90.43062,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Station number listed by Dhaka Fire Service",
+        "phone": "01730002216",
+        "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1"
+      }
+    ],
+    "description": "Listed by Dhaka Fire Service. Map position: https://www.openstreetmap.org/way/534442778",
+    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-LALBAGH",
+    "name": "Lalbagh Fire Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Lalbagh",
+    "address": "Lalbagh, Dhaka",
+    "latitude": 23.7216219,
+    "longitude": 90.3903229,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Station number listed by Dhaka Fire Service",
+        "phone": "01730002218",
+        "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1"
+      }
+    ],
+    "description": "Listed by Dhaka Fire Service. Map position: https://www.openstreetmap.org/node/5233901522",
+    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-PALASHI",
+    "name": "Palashi Barrack Fire Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Palashi",
+    "address": "Palashi, Dhaka",
+    "latitude": 23.72551,
+    "longitude": 90.3893,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Station number listed by Dhaka Fire Service",
+        "phone": "01730002219",
+        "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1"
+      }
+    ],
+    "description": "Listed by Dhaka Fire Service. Map position: https://www.openstreetmap.org/way/259537197",
+    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-KHILGAON",
+    "name": "Khilgaon Fire Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Khilgaon",
+    "address": "Khilgaon, Dhaka",
+    "latitude": 23.746025,
+    "longitude": 90.4307839,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Station number listed by Dhaka Fire Service",
+        "phone": "01730002225",
+        "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1"
+      }
+    ],
+    "description": "Listed by Dhaka Fire Service. Map position: https://www.openstreetmap.org/node/6534986752",
+    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-TEJGAON",
+    "name": "Tejgaon Fire Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Tejgaon",
+    "address": "Tejgaon, Dhaka",
+    "latitude": 23.76452,
+    "longitude": 90.40062,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Station number listed by Dhaka Fire Service",
+        "phone": "01730002226",
+        "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1"
+      }
+    ],
+    "description": "Listed by Dhaka Fire Service. Map position: https://www.openstreetmap.org/node/4524600092",
+    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-MOHAMMADPUR",
+    "name": "Mohammadpur Fire Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Mohammadpur",
+    "address": "Mohammadpur, Dhaka",
+    "latitude": 23.7586196,
+    "longitude": 90.373481,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Station number listed by Dhaka Fire Service",
+        "phone": "01730002227",
+        "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1"
+      }
+    ],
+    "description": "Listed by Dhaka Fire Service. Map position: https://www.openstreetmap.org/way/1531151893",
+    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-UTTARA",
+    "name": "Uttara Fire Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Uttara",
+    "address": "Uttara, Dhaka",
+    "latitude": 23.875562499999997,
+    "longitude": 90.37031249999998,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Station number listed by Dhaka Fire Service",
+        "phone": "01730082230",
+        "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1"
+      }
+    ],
+    "description": "Listed by Dhaka Fire Service. Map position: https://www.bizsouthasia.com/BD/fire-service-civil-defence-station_386-01839-421521",
+    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-DHAKA-DMCH-BURN",
+    "name": "Dhaka Medical College Hospital Burn Unit",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Shahbag",
+    "address": "Secretariat Road, Dhaka",
+    "latitude": 23.726,
+    "longitude": 90.3976,
+    "service_types": [
+      "burn_care"
+    ],
+    "contacts": [],
+    "description": "DGHS lists the 100-bed Burn Unit as a separate facility at DMCH.",
+    "source_url": "https://hrm.dghs.gov.bd/public/facility-registry/facilities/16772/profile?tab=detailed-information",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-DHAKA-BMC-BURN",
+    "name": "Bangladesh Medical College Hospital Burn and Plastic Surgery",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Dhanmondi",
+    "address": "House 34, Road 14/A, Dhanmondi, Dhaka",
+    "latitude": 23.7501949,
+    "longitude": 90.3697475,
+    "service_types": [
+      "burn_care"
+    ],
+    "contacts": [],
+    "description": "The hospital publishes burn and plastic surgery services. Map position: https://www.openstreetmap.org/node/1787174815",
+    "source_url": "https://bmc-bd.edu.bd/burn-and-plastic-surgery.html",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-MIRPUR",
+    "name": "Mirpur Fire Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Mirpur 10",
+    "address": "Mirpur 10, Dhaka",
+    "latitude": 23.80708,
+    "longitude": 90.36742,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Station number listed by Dhaka Fire Service",
+        "phone": "01730002229",
+        "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1"
+      }
+    ],
+    "description": "Listed by Dhaka Fire Service. Map position: https://bangladesh.worldplaces.me/view-place/59201446-mirpur-fire-service-and-civil-defence-station-dhaka.html",
+    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-DEMRA",
+    "name": "Demra Fire Station",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Sarulia, Demra",
+    "address": "Sarulia, Demra, Dhaka",
+    "latitude": 23.714044,
+    "longitude": 90.498056,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Station number listed by Dhaka Fire Service",
+        "phone": "01730002302",
+        "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1"
+      }
+    ],
+    "description": "Listed by Dhaka Fire Service. Map position: https://www.aiib.org/en/projects/details/2023/_download/bangladesh/EIA-for-RAD-Elevated-Expressway_09-Apr-2023_compressed.pdf",
+    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bcct/2024/12/ae54b502096c49ea8c9a79d1b955a454.pdf#page=1",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-DHAKA-JBFH-BURN",
+    "name": "Japan Bangladesh Friendship Hospital Burn Care",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Dhanmondi",
+    "address": "Plot 55, Satmasjid Road, Zigatola, Dhaka",
+    "latitude": 23.7395255,
+    "longitude": 90.3750497,
+    "service_types": [
+      "burn_care"
+    ],
+    "contacts": [],
+    "description": "Hospital department lists burn injury treatment and rehabilitation. Map position: https://www.openstreetmap.org/way/262511010",
+    "source_url": "https://www.jbfh.org.bd/department.php?id=65",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-DHAKA-EVERCARE-BURN",
+    "name": "Evercare Hospital Dhaka Burn Care",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Bashundhara",
+    "address": "Plot 81, Block E, Bashundhara Residential Area, Dhaka",
+    "latitude": 23.8101005,
+    "longitude": 90.4316745,
+    "service_types": [
+      "burn_care"
+    ],
+    "contacts": [],
+    "description": "Hospital lists burns treatment and rehabilitation within its plastic surgery department. Map position: https://www.openstreetmap.org/way/974287986",
+    "source_url": "https://www.evercarebd.com/en/dhaka/specialities/plastic-reconstructive-cosmetic-surgery",
+    "last_verified": "2026-12-02",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  }
+]

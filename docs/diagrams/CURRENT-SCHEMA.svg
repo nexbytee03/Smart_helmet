@@ -1,0 +1,400 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2140" height="1840" viewBox="0 0 2140 1840"><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6" fill="none" stroke="#52769d" stroke-width="1.3"/></marker></defs>
+<rect x="0" y="0" width="2140" height="1840" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="60" y="62" font-family="Arial, sans-serif" font-size="34" fill="#12253a" font-weight="700">NEXBYTE  /  CURRENT DATABASE SCHEMA</text>
+<text x="60" y="101" font-family="Arial, sans-serif" font-size="21" fill="#27374a" font-weight="400">Observed in nexbyte_helmet on Alwaysdata · 4 November 2026 · 7 tables</text>
+<text x="60" y="132" font-family="Arial, sans-serif" font-size="17" fill="#27374a" font-weight="400">Arrows point from child table to referenced parent. Labels give allowed parent and child counts.</text>
+<polyline points="760,290 660,290" fill="none" stroke="#52769d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="-6" y="-20" width="12" height="28" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="0" y="0" font-family="Arial, sans-serif" font-size="16" fill="#385b7f" font-weight="600"></text>
+<polyline points="1460,290 1360,290" fill="none" stroke="#52769d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="-6" y="-20" width="12" height="28" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="0" y="0" font-family="Arial, sans-serif" font-size="16" fill="#385b7f" font-weight="600"></text>
+<text x="666" y="260" font-family="Arial, sans-serif" font-size="14" fill="#27374a" font-weight="400">0..1</text>
+<text x="666" y="312" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">to 0..N</text>
+<text x="1366" y="260" font-family="Arial, sans-serif" font-size="14" fill="#27374a" font-weight="400">0..1</text>
+<text x="1366" y="312" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">to 0..N</text>
+<polyline points="180,700 180,480" fill="none" stroke="#52769d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="194" y="545" width="219" height="28" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="200" y="565" font-family="Arial, sans-serif" font-size="16" fill="#385b7f" font-weight="600">user 0..1 / alerts 0..N</text>
+<polyline points="1060,700 1060,615 1760,615 1760,416" fill="none" stroke="#52769d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="1314" y="580" width="228" height="28" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1320" y="600" font-family="Arial, sans-serif" font-size="16" fill="#385b7f" font-weight="600">helmet 1 / readings 0..N</text>
+<polyline points="500,700 500,650 2100,650 2100,340 2060,340" fill="none" stroke="#52769d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="1474" y="657" width="210" height="28" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1480" y="677" font-family="Arial, sans-serif" font-size="16" fill="#385b7f" font-weight="600">helmet 1 / alerts 0..N</text>
+<polyline points="660,900 760,900" fill="none" stroke="#52769d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="-6" y="-20" width="12" height="28" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="0" y="0" font-family="Arial, sans-serif" font-size="16" fill="#385b7f" font-weight="600"></text>
+<text x="666" y="860" font-family="Arial, sans-serif" font-size="14" fill="#27374a" font-weight="400">0..1</text>
+<text x="666" y="927" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">to 0..N</text>
+<polyline points="1760,1430 1760,1298" fill="none" stroke="#52769d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="1474" y="1355" width="291" height="28" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1480" y="1375" font-family="Arial, sans-serif" font-size="16" fill="#385b7f" font-weight="600">institution 1 / categories 0..N</text>
+<rect x="60" y="170" width="600" height="310" rx="10" fill="#ffffff" stroke="#d2dce6"/>
+<rect x="60" y="170" width="600" height="45" rx="8" fill="#173954" stroke="none"/>
+<text x="78" y="200" font-family="Arial, sans-serif" font-size="24" fill="#ffffff" font-weight="700">users</text>
+<text x="78" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">COLUMN</text>
+<text x="347" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">TYPE</text>
+<text x="522" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">KEY</text>
+<text x="608" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">NULL</text>
+<rect x="61" y="250" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="78" y="272" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="600">user_id</text>
+<text x="347" y="272" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">INT U</text>
+<text x="522" y="272" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">PK,UQ*</text>
+<text x="614" y="272" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="78" y="304" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">name</text>
+<text x="347" y="304" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(100)</text>
+<text x="522" y="304" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="614" y="304" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="61" y="314" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="78" y="336" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">email</text>
+<text x="347" y="336" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(254)</text>
+<text x="522" y="336" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">UQ</text>
+<text x="614" y="336" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="78" y="368" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">password_hash</text>
+<text x="347" y="368" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(255)</text>
+<text x="522" y="368" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="614" y="368" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="61" y="378" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="78" y="400" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">role</text>
+<text x="347" y="400" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">ENUM</text>
+<text x="522" y="400" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">UQ*</text>
+<text x="614" y="400" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="78" y="432" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">created_at</text>
+<text x="347" y="432" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">DATETIME</text>
+<text x="522" y="432" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="614" y="432" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="61" y="442" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="78" y="464" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">admin_slot</text>
+<text x="347" y="464" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">TINYINT(4) [G]</text>
+<text x="522" y="464" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">UQ</text>
+<text x="614" y="464" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="760" y="170" width="600" height="342" rx="10" fill="#ffffff" stroke="#d2dce6"/>
+<rect x="760" y="170" width="600" height="45" rx="8" fill="#173954" stroke="none"/>
+<text x="778" y="200" font-family="Arial, sans-serif" font-size="24" fill="#ffffff" font-weight="700">workers</text>
+<text x="778" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">COLUMN</text>
+<text x="1047" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">TYPE</text>
+<text x="1222" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">KEY</text>
+<text x="1308" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">NULL</text>
+<rect x="761" y="250" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="272" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="600">worker_id</text>
+<text x="1047" y="272" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">INT U</text>
+<text x="1222" y="272" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">PK</text>
+<text x="1314" y="272" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="778" y="304" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">name</text>
+<text x="1047" y="304" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(100)</text>
+<text x="1222" y="304" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="304" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="761" y="314" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="336" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">department</text>
+<text x="1047" y="336" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(50)</text>
+<text x="1222" y="336" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="336" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="778" y="368" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">phone</text>
+<text x="1047" y="368" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(20)</text>
+<text x="1222" y="368" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="368" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="761" y="378" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="400" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">created_at</text>
+<text x="1047" y="400" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">DATETIME</text>
+<text x="1222" y="400" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="400" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="778" y="432" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">supervisor_id</text>
+<text x="1047" y="432" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">INT U</text>
+<text x="1222" y="432" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">FK</text>
+<text x="1314" y="432" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="761" y="442" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="464" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">supervisor_role</text>
+<text x="1047" y="464" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">ENUM</text>
+<text x="1222" y="464" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">FK</text>
+<text x="1314" y="464" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="778" y="496" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">location_name</text>
+<text x="1047" y="496" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(255)</text>
+<text x="1222" y="496" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="496" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="1460" y="170" width="600" height="246" rx="10" fill="#ffffff" stroke="#d2dce6"/>
+<rect x="1460" y="170" width="600" height="45" rx="8" fill="#173954" stroke="none"/>
+<text x="1478" y="200" font-family="Arial, sans-serif" font-size="24" fill="#ffffff" font-weight="700">helmets</text>
+<text x="1478" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">COLUMN</text>
+<text x="1747" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">TYPE</text>
+<text x="1922" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">KEY</text>
+<text x="2008" y="238" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">NULL</text>
+<rect x="1461" y="250" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="272" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="600">helmet_id</text>
+<text x="1747" y="272" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">INT U</text>
+<text x="1922" y="272" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">PK</text>
+<text x="2014" y="272" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="1478" y="304" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">worker_id</text>
+<text x="1747" y="304" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">INT U</text>
+<text x="1922" y="304" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">FK</text>
+<text x="2014" y="304" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="1461" y="314" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="336" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">serial_number</text>
+<text x="1747" y="336" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(50)</text>
+<text x="1922" y="336" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">UQ</text>
+<text x="2014" y="336" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="1478" y="368" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">status</text>
+<text x="1747" y="368" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">ENUM</text>
+<text x="1922" y="368" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="368" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="1461" y="378" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="400" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">last_seen</text>
+<text x="1747" y="400" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">DATETIME</text>
+<text x="1922" y="400" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="400" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="60" y="700" width="600" height="374" rx="10" fill="#ffffff" stroke="#d2dce6"/>
+<rect x="60" y="700" width="600" height="45" rx="8" fill="#173954" stroke="none"/>
+<text x="78" y="730" font-family="Arial, sans-serif" font-size="24" fill="#ffffff" font-weight="700">alerts</text>
+<text x="78" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">COLUMN</text>
+<text x="347" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">TYPE</text>
+<text x="522" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">KEY</text>
+<text x="608" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">NULL</text>
+<rect x="61" y="780" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="78" y="802" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="600">alert_id</text>
+<text x="347" y="802" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">BIGINT U</text>
+<text x="522" y="802" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">PK</text>
+<text x="614" y="802" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="78" y="834" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">helmet_id</text>
+<text x="347" y="834" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">INT U</text>
+<text x="522" y="834" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">FK</text>
+<text x="614" y="834" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="61" y="844" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="78" y="866" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">data_id</text>
+<text x="347" y="866" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">BIGINT U</text>
+<text x="522" y="866" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">FK</text>
+<text x="614" y="866" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="78" y="898" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">acknowledged_by</text>
+<text x="347" y="898" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">INT U</text>
+<text x="522" y="898" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">FK</text>
+<text x="614" y="898" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="61" y="908" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="78" y="930" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">alert_type</text>
+<text x="347" y="930" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">ENUM</text>
+<text x="522" y="930" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="614" y="930" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="78" y="962" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">message</text>
+<text x="347" y="962" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">TEXT</text>
+<text x="522" y="962" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="614" y="962" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="61" y="972" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="78" y="994" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">status</text>
+<text x="347" y="994" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">ENUM</text>
+<text x="522" y="994" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="614" y="994" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="78" y="1026" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">triggered_at</text>
+<text x="347" y="1026" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">DATETIME(3)</text>
+<text x="522" y="1026" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="614" y="1026" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="61" y="1036" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="78" y="1058" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">acknowledged_at</text>
+<text x="347" y="1058" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">DATETIME(3)</text>
+<text x="522" y="1058" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="614" y="1058" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="760" y="700" width="600" height="758" rx="10" fill="#ffffff" stroke="#d2dce6"/>
+<rect x="760" y="700" width="600" height="45" rx="8" fill="#173954" stroke="none"/>
+<text x="778" y="730" font-family="Arial, sans-serif" font-size="24" fill="#ffffff" font-weight="700">sensor_data</text>
+<text x="778" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">COLUMN</text>
+<text x="1047" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">TYPE</text>
+<text x="1222" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">KEY</text>
+<text x="1308" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">NULL</text>
+<rect x="761" y="780" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="802" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="600">data_id</text>
+<text x="1047" y="802" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">BIGINT U</text>
+<text x="1222" y="802" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">PK,UQ*</text>
+<text x="1314" y="802" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="778" y="834" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">helmet_id</text>
+<text x="1047" y="834" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">INT U</text>
+<text x="1222" y="834" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">FK,UQ*</text>
+<text x="1314" y="834" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="761" y="844" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="866" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">recorded_at</text>
+<text x="1047" y="866" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">DATETIME(3)</text>
+<text x="1222" y="866" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="866" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="778" y="898" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">temperature</text>
+<text x="1047" y="898" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">FLOAT</text>
+<text x="1222" y="898" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="898" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="761" y="908" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="930" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">humidity</text>
+<text x="1047" y="930" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">FLOAT</text>
+<text x="1222" y="930" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="930" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="778" y="962" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">gas_level</text>
+<text x="1047" y="962" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">SMALLINT U</text>
+<text x="1222" y="962" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="962" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="761" y="972" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="994" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">acceleration_x</text>
+<text x="1047" y="994" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">FLOAT</text>
+<text x="1222" y="994" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="994" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="778" y="1026" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">acceleration_y</text>
+<text x="1047" y="1026" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">FLOAT</text>
+<text x="1222" y="1026" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1026" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="761" y="1036" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="1058" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">acceleration_z</text>
+<text x="1047" y="1058" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">FLOAT</text>
+<text x="1222" y="1058" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1058" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="778" y="1090" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">gyro_x</text>
+<text x="1047" y="1090" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">FLOAT</text>
+<text x="1222" y="1090" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1090" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="761" y="1100" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="1122" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">gyro_y</text>
+<text x="1047" y="1122" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">FLOAT</text>
+<text x="1222" y="1122" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1122" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="778" y="1154" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">gyro_z</text>
+<text x="1047" y="1154" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">FLOAT</text>
+<text x="1222" y="1154" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1154" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="761" y="1164" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="1186" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">flame_detected</text>
+<text x="1047" y="1186" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">TINYINT(1)</text>
+<text x="1222" y="1186" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1186" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="778" y="1218" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">fall_detected</text>
+<text x="1047" y="1218" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">TINYINT(1)</text>
+<text x="1222" y="1218" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1218" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="761" y="1228" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="1250" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">impact_detected</text>
+<text x="1047" y="1250" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">TINYINT(1)</text>
+<text x="1222" y="1250" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1250" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="778" y="1282" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">helmet_worn</text>
+<text x="1047" y="1282" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">TINYINT(1)</text>
+<text x="1222" y="1282" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1282" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="761" y="1292" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="1314" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">sos_pressed</text>
+<text x="1047" y="1314" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">TINYINT(1)</text>
+<text x="1222" y="1314" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1314" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="778" y="1346" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">battery_percentage</text>
+<text x="1047" y="1346" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">DECIMAL(5,2)</text>
+<text x="1222" y="1346" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1346" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="761" y="1356" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="1378" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">gas_detected</text>
+<text x="1047" y="1378" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">TINYINT(1)</text>
+<text x="1222" y="1378" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1378" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="778" y="1410" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">temperature_detected</text>
+<text x="1047" y="1410" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">TINYINT(1)</text>
+<text x="1222" y="1410" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1410" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="761" y="1420" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="778" y="1442" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">humidity_detected</text>
+<text x="1047" y="1442" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">TINYINT(1)</text>
+<text x="1222" y="1442" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="1314" y="1442" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="1460" y="700" width="600" height="598" rx="10" fill="#ffffff" stroke="#d2dce6"/>
+<rect x="1460" y="700" width="600" height="45" rx="8" fill="#315b60" stroke="none"/>
+<text x="1478" y="730" font-family="Arial, sans-serif" font-size="24" fill="#ffffff" font-weight="700">emergency_institutions</text>
+<text x="1478" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">COLUMN</text>
+<text x="1747" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">TYPE</text>
+<text x="1922" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">KEY</text>
+<text x="2008" y="768" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">NULL</text>
+<rect x="1461" y="780" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="802" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="600">institution_id</text>
+<text x="1747" y="802" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(64)</text>
+<text x="1922" y="802" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">PK</text>
+<text x="2014" y="802" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="1478" y="834" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">name</text>
+<text x="1747" y="834" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(200)</text>
+<text x="1922" y="834" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="834" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="1461" y="844" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="866" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">record_kind</text>
+<text x="1747" y="866" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">ENUM</text>
+<text x="1922" y="866" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="866" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="1478" y="898" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">city</text>
+<text x="1747" y="898" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(100)</text>
+<text x="1922" y="898" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="898" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="1461" y="908" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="930" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">coverage</text>
+<text x="1747" y="930" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(100)</text>
+<text x="1922" y="930" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="930" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="1478" y="962" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">area</text>
+<text x="1747" y="962" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(100)</text>
+<text x="1922" y="962" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="962" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="1461" y="972" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="994" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">address</text>
+<text x="1747" y="994" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(500)</text>
+<text x="1922" y="994" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="994" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="1478" y="1026" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">latitude</text>
+<text x="1747" y="1026" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">DECIMAL(9,6)</text>
+<text x="1922" y="1026" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="1026" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<rect x="1461" y="1036" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="1058" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">longitude</text>
+<text x="1747" y="1058" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">DECIMAL(9,6)</text>
+<text x="1922" y="1058" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="1058" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">YES</text>
+<text x="1478" y="1090" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">contacts</text>
+<text x="1747" y="1090" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">LONGTEXT</text>
+<text x="1922" y="1090" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="1090" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="1461" y="1100" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="1122" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">description</text>
+<text x="1747" y="1122" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">TEXT</text>
+<text x="1922" y="1122" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="1122" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="1478" y="1154" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">source_url</text>
+<text x="1747" y="1154" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(1000)</text>
+<text x="1922" y="1154" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="1154" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="1461" y="1164" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="1186" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">last_verified</text>
+<text x="1747" y="1186" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">DATE</text>
+<text x="1922" y="1186" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="1186" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="1478" y="1218" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">verification_method</text>
+<text x="1747" y="1218" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">ENUM</text>
+<text x="1922" y="1218" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="1218" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="1461" y="1228" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="1250" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">availability_status</text>
+<text x="1747" y="1250" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">ENUM</text>
+<text x="1922" y="1250" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="1250" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="1478" y="1282" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="400">record_sha256</text>
+<text x="1747" y="1282" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">CHAR(64)</text>
+<text x="1922" y="1282" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">—</text>
+<text x="2014" y="1282" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<rect x="1460" y="1430" width="600" height="150" rx="10" fill="#ffffff" stroke="#d2dce6"/>
+<rect x="1460" y="1430" width="600" height="45" rx="8" fill="#315b60" stroke="none"/>
+<text x="1478" y="1460" font-family="Arial, sans-serif" font-size="24" fill="#ffffff" font-weight="700">emergency_service_categories</text>
+<text x="1478" y="1498" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">COLUMN</text>
+<text x="1747" y="1498" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">TYPE</text>
+<text x="1922" y="1498" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">KEY</text>
+<text x="2008" y="1498" font-family="Arial, sans-serif" font-size="13" fill="#6b7c8f" font-weight="700">NULL</text>
+<rect x="1461" y="1510" width="598" height="32" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="1478" y="1532" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="600">institution_id</text>
+<text x="1747" y="1532" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">VARCHAR(64)</text>
+<text x="1922" y="1532" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">PK,FK</text>
+<text x="2014" y="1532" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="1478" y="1564" font-family="Arial, sans-serif" font-size="17" fill="#20364d" font-weight="600">service_type</text>
+<text x="1747" y="1564" font-family="Arial, sans-serif" font-size="16" fill="#27374a" font-weight="400">ENUM</text>
+<text x="1922" y="1564" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">PK</text>
+<text x="2014" y="1564" font-family="Arial, sans-serif" font-size="13" fill="#27374a" font-weight="400">NO</text>
+<text x="60" y="1570" font-family="Arial, sans-serif" font-size="21" fill="#173954" font-weight="700">KEYS AND RELATIONSHIPS</text>
+<text x="60" y="1608" font-family="Arial, sans-serif" font-size="17" fill="#27374a" font-weight="400">PK = primary key   FK = foreign key   UQ = unique   UQ* = member of a composite unique key</text>
+<text x="60" y="1632" font-family="Arial, sans-serif" font-size="17" fill="#27374a" font-weight="400">U = unsigned integer   [G] = stored generated column   NULL = whether a value may be absent</text>
+<text x="60" y="1656" font-family="Arial, sans-serif" font-size="17" fill="#27374a" font-weight="400">workers(supervisor_id, supervisor_role) → users(user_id, role). Assigned role is constrained to supervisor.</text>
+<text x="60" y="1680" font-family="Arial, sans-serif" font-size="17" fill="#27374a" font-weight="400">alerts(data_id, helmet_id) → sensor_data(data_id, helmet_id). A linked reading must match the alert helmet.</text>
+<text x="60" y="1704" font-family="Arial, sans-serif" font-size="17" fill="#27374a" font-weight="400">emergency_service_categories has a composite primary key (institution_id, service_type).</text>
+<text x="60" y="1728" font-family="Arial, sans-serif" font-size="17" fill="#27374a" font-weight="400">All foreign keys restrict parent deletion. Existing admin deletion / identity changes are blocked by triggers.</text>
+<text x="60" y="1752" font-family="Arial, sans-serif" font-size="17" fill="#27374a" font-weight="400">Boolean flags appear as TINYINT(1) in MariaDB. contacts is LONGTEXT with a JSON-validity constraint.</text>
+<text x="60" y="1776" font-family="Arial, sans-serif" font-size="17" fill="#27374a" font-weight="400">Battery storage exists but is hidden in the interface. Worker coordinates are absent.</text>
+<text x="60" y="1800" font-family="Arial, sans-serif" font-size="17" fill="#27374a" font-weight="400">Full ENUM values, defaults and constraints are in CURRENT-SCHEMA.sql. Comparison is in SCHEMA-COMPARISON.md.</text>
+</svg>

@@ -1,0 +1,15 @@
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
+RewriteRule ^ https://nexbyte.alwaysdata.net%{REQUEST_URI} [R=301,L]
+# Only these public files bypass PHP. All other paths retain the router allowlist.
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^assets/(vendor/chartjs/chart\.umd\.min\.js|vendor/tabler/tabler\.min\.(css|js)|bootstrap\.min\.css|style\.css|dashboard\.js|worker\.js|emergency\.js|voice_messages\.js)$ - [END]
+RewriteRule ^ index.php [END]
+<IfModule mod_headers.c>
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "public, max-age=86400"
+        Header set X-Content-Type-Options "nosniff"
+    </FilesMatch>
+</IfModule>

@@ -60,7 +60,7 @@ Open the sketch matching its folder name in the Arduino IDE with ESP32 board sup
 
 | Sketch in firmware/ | Configuration |
 | --- | --- |
-| NexByte_Helmet_TTS | Match HELMET_ID to the serial number registered in the portal. Check the radio frequency on both boards. |
+| NexByte_Helmet_TTS | Match HELMET_ID to the serial number registered in the portal. Check the radio frequency on both boards. The team sketch uses experimental fall thresholds that need hardware validation. |
 | Supervisor_LoRa_WiFi_Hosted | HTTPS gateway. Check all three URLs before flashing. They point to the hosted portal by default. |
 | SmartHelmet_Local_Gateway | Local experiment. Replace the example address with a reachable test server and check transport settings. The loopback demo server is only accessible from its own computer. |
 

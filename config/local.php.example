@@ -1,0 +1,8 @@
+<?php
+// Copy to local.php (ignored by Git). Environment variables take precedence.
+// XAMPP on macOS: use its socket, never the Homebrew /tmp/mysql.sock socket.
+return [
+ 'host'=>'localhost', 'user'=>'root', 'password'=>'', 'name'=>'smart_helmet',
+ 'port'=>3307, 'socket'=>'/Applications/XAMPP/xamppfiles/var/mysql/mysql.sock',
+];
+// Windows/Linux TCP: set host to 127.0.0.1, socket to null, and the XAMPP port.

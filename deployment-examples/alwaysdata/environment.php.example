@@ -1,0 +1,5 @@
+<?php
+putenv('HELMET_DB_HOST=mysql-nexbyte.alwaysdata.net');
+putenv('HELMET_DB_USER=nexbyte');
+putenv('HELMET_DB_NAME=nexbyte_helmet');
+putenv('HELMET_DB_PASSWORD='.rtrim(file_get_contents(__DIR__.'/database-password.txt'), "\r\n"));

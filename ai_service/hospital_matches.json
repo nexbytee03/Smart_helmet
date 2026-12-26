@@ -1,0 +1,258 @@
+{
+  "matched": [
+    {
+      "ambulance_name": "Dhaka Medical College Hospital",
+      "hospital_name": "Dhaka Medical College Hospital",
+      "address": "Secretariat Rd",
+      "facility_type": "Government hospital",
+      "historical_incidents": 98488,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "Sir Salimullah Medical College",
+      "hospital_name": "Sir Salimullah Medical College",
+      "address": "Mitford Rd",
+      "facility_type": "Government hospital",
+      "historical_incidents": 147556,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "Shahabuddin Medical College Hospital",
+      "hospital_name": "Shahabuddin Medical College Hospital",
+      "address": "House-12 Rd No 113/A",
+      "facility_type": "Hospital",
+      "historical_incidents": 22510,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "National Institute of Traumatology and Orthopaedic Rehabilitation (NITOR)",
+      "hospital_name": "National Institute of Traumatology and Orthopaedic Rehabilitation (NITOR)",
+      "address": "Sayed Mahbub Morshed Rd",
+      "facility_type": "Specialized hospital",
+      "historical_incidents": 94128,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "Ibn Sina Diagnostic & Consultation Center",
+      "hospital_name": "Ibn Sina Diagnostic & Consultation Centre, Uttara",
+      "address": "House#52 Gareeb-e-Nawaz Ave",
+      "facility_type": "Diagnostic center",
+      "historical_incidents": 32149,
+      "match_type": "fuzzy_high_confidence",
+      "similarity": 0.925
+    },
+    {
+      "ambulance_name": "Mugda Medical College Hospital",
+      "hospital_name": "Mugda Medical College and Hospital",
+      "address": "Hazi Kadam Ali Rd",
+      "facility_type": "Government hospital",
+      "historical_incidents": 129294,
+      "match_type": "fuzzy_high_confidence",
+      "similarity": 0.938
+    },
+    {
+      "ambulance_name": "Square Hospitals Ltd.",
+      "hospital_name": "Square Hospitals Ltd.",
+      "address": "18 Bir Uttam Qazi Nuruzzaman Sarak West, Panthapath",
+      "facility_type": "Hospital",
+      "historical_incidents": 6699,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "Kurmitola General Hospital",
+      "hospital_name": "Kurmitola General Hospital",
+      "address": "Tongi Diversion Rd",
+      "facility_type": "Government hospital",
+      "historical_incidents": 56540,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "United Hospital Limited",
+      "hospital_name": "United Hospital Limited",
+      "address": "Plot 15 Rd No 71",
+      "facility_type": "Private hospital",
+      "historical_incidents": 19588,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "Japan Bangladesh Friendship Hospital",
+      "hospital_name": "জাপান বাংলাদেশ ফ্রেন্ডশিপ হাসপাতাল (Japan Bangladesh Friendship Hospital)",
+      "address": "Bus Stand, 55 Satmasjid Road",
+      "facility_type": "Private hospital",
+      "historical_incidents": 17602,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "Evercare Hospital Dhaka",
+      "hospital_name": "Evercare Hospital Dhaka",
+      "address": "Plot 81, Block-E, Bashundhara Rd",
+      "facility_type": "Hospital",
+      "historical_incidents": 97707,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "National Institute of Mental Health & Hospital",
+      "hospital_name": "National Institute of Mental Health and Hospital",
+      "address": "Q9C9+X74",
+      "facility_type": "Government hospital",
+      "historical_incidents": 9558,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "Combined Military Hospital (CMH)",
+      "hospital_name": "Combined Military Hospital (CMH)",
+      "address": "R97X+QHJ, C.M.H In Road",
+      "facility_type": "Military hospital",
+      "historical_incidents": 14882,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "Ad-din Medical College Hospital",
+      "hospital_name": "Ad-Din Medical College Hospital",
+      "address": "2 Bara Maghbazar, Outer Circular Rd",
+      "facility_type": "Private hospital",
+      "historical_incidents": 52154,
+      "match_type": "normalized_exact"
+    },
+    {
+      "ambulance_name": "Dhaka Shishu Hospital",
+      "hospital_name": "Dhaka Sishu Hospital",
+      "address": "Q9F9+6FM",
+      "facility_type": "Hospital",
+      "historical_incidents": 26704,
+      "match_type": "fuzzy_high_confidence",
+      "similarity": 0.976
+    },
+    {
+      "ambulance_name": "Bangladesh Specialized Hospital",
+      "hospital_name": "Bangladesh Specialized Hospital",
+      "address": "21 Mirpur Rd",
+      "facility_type": "Private hospital",
+      "historical_incidents": 35074,
+      "match_type": "normalized_exact"
+    }
+  ],
+  "needs_manual_review": [
+    {
+      "ambulance_name": "Bangladesh Eye Hospital",
+      "historical_incidents": 22999,
+      "possible_matches": [
+        {
+          "name": "Bangladesh ENT Hospital",
+          "address": "4/1-A Sobhanbag, Mirpur Road Navana Newbury place(3rd floor) Opposite to, Dhaka",
+          "similarity": 0.913
+        },
+        {
+          "name": "Bangladesh eye care hospital",
+          "address": "PCP7+M24",
+          "similarity": 0.902
+        }
+      ],
+      "reason": "Ambiguous fuzzy match"
+    },
+    {
+      "ambulance_name": "Kuwait Bangladesh Friendship Govt. Hospital",
+      "historical_incidents": 336785,
+      "possible_matches": [
+        {
+          "name": "Kuwait Bangladesh Friendship Govt. Hospital",
+          "address": "319 Isakha Ave"
+        },
+        {
+          "name": "Kuwait Bangladesh Friendship Government Hospital.",
+          "address": "V9GH+8QG"
+        }
+      ],
+      "reason": "Multiple branches or addresses"
+    },
+    {
+      "ambulance_name": "Labaid Specialized Hospital",
+      "historical_incidents": 8989,
+      "possible_matches": [
+        {
+          "name": "LABAID Specialized Hospital",
+          "address": "House- -1 and, 6, Road No. 4"
+        },
+        {
+          "name": "LABAID SPECIALIZED HOSPITAL",
+          "address": "2nd Floor, House-06 Rd 04"
+        }
+      ],
+      "reason": "Multiple branches or addresses"
+    }
+  ],
+  "unmatched": [
+    {
+      "ambulance_name": "Farazy Hospital",
+      "historical_incidents": 99277
+    },
+    {
+      "ambulance_name": "Universal Medical College Hospital",
+      "historical_incidents": 116567
+    },
+    {
+      "ambulance_name": "Dhaka Dental College",
+      "historical_incidents": 300721
+    },
+    {
+      "ambulance_name": "National Institute of Cardiovascular Diseases",
+      "historical_incidents": 49537
+    },
+    {
+      "ambulance_name": "Bangabandhu Sheikh Mujib Medical University (BSMMU)",
+      "historical_incidents": 96412
+    },
+    {
+      "ambulance_name": "Aysha Memorial Hospital",
+      "historical_incidents": 20982
+    },
+    {
+      "ambulance_name": "Islami Bank Hospital",
+      "historical_incidents": 58704
+    },
+    {
+      "ambulance_name": "Green Life Hospital",
+      "historical_incidents": 15959
+    },
+    {
+      "ambulance_name": "Eye Hospital, Farmgate",
+      "historical_incidents": 47506
+    },
+    {
+      "ambulance_name": "Comfort Diagnostic Center",
+      "historical_incidents": 18033
+    },
+    {
+      "ambulance_name": "Praava Health",
+      "historical_incidents": 12893
+    },
+    {
+      "ambulance_name": "Better Life Hospital",
+      "historical_incidents": 40830
+    },
+    {
+      "ambulance_name": "Holy Family Red Crescent Medical College",
+      "historical_incidents": 31071
+    },
+    {
+      "ambulance_name": "Prescription Point",
+      "historical_incidents": 20332
+    },
+    {
+      "ambulance_name": "Central Hospital, Dhanmondi",
+      "historical_incidents": 7195
+    },
+    {
+      "ambulance_name": "Samorita Hospital",
+      "historical_incidents": 10060
+    },
+    {
+      "ambulance_name": "BRB Hospital",
+      "historical_incidents": 6724
+    },
+    {
+      "ambulance_name": "National Institute of Kidney Diseases & Urology",
+      "historical_incidents": 5384
+    }
+  ]
+}

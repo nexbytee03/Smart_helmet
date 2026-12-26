@@ -1,0 +1,120 @@
+[
+  {
+    "institution_id": "DHK-EVERCARE",
+    "name": "Evercare Hospital Dhaka",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "Bashundhara",
+    "address": "Plot 81, Block E, Bashundhara R/A, Dhaka 1229, Bangladesh",
+    "latitude": null,
+    "longitude": null,
+    "service_types": [
+      "emergency_hospital",
+      "ambulance",
+      "trauma_care"
+    ],
+    "contacts": [
+      {
+        "label": "Hospital hotline",
+        "phone": "10678",
+        "source_url": "https://www.evercarebd.com/en/dhaka/specialities/accident-emergency"
+      },
+      {
+        "label": "Ambulance",
+        "phone": "01714090000",
+        "source_url": "https://www.evercarebd.com/en/dhaka/specialities/accident-emergency"
+      }
+    ],
+    "description": "Emergency department with trauma care and equipped ambulance services.",
+    "source_url": "https://www.evercarebd.com/en/dhaka/specialities/accident-emergency",
+    "last_verified": "2026-10-18",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "DHK-SQUARE",
+    "name": "Square Hospitals Ltd. — Panthapath",
+    "record_kind": "facility",
+    "city": "Dhaka",
+    "coverage": "Dhaka",
+    "area": "West Panthapath",
+    "address": "18/F, Bir Uttam Qazi Nuruzzaman Sarak, West Panthapath, Dhaka 1205, Bangladesh",
+    "latitude": null,
+    "longitude": null,
+    "service_types": [
+      "emergency_hospital",
+      "ambulance",
+      "trauma_care"
+    ],
+    "contacts": [
+      {
+        "label": "Hospital hotline; ask for emergency services",
+        "phone": "10616",
+        "source_url": "https://squarehospital.com/page/11/square-emergency-centre"
+      }
+    ],
+    "description": "Emergency department, trauma team and ambulance services at the main hospital.",
+    "source_url": "https://squarehospital.com/page/11/square-emergency-centre",
+    "last_verified": "2026-10-18",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-FIRE-102",
+    "name": "Bangladesh Fire Service and Civil Defence control room",
+    "record_kind": "dispatch",
+    "city": null,
+    "coverage": "Bangladesh",
+    "area": null,
+    "address": null,
+    "latitude": null,
+    "longitude": null,
+    "service_types": [
+      "fire_service"
+    ],
+    "contacts": [
+      {
+        "label": "Fire Service hotline",
+        "phone": "102",
+        "source_url": "https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89"
+      },
+      {
+        "label": "Control room alternate",
+        "phone": "02223355555",
+        "source_url": "https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89"
+      }
+    ],
+    "description": "Fire-service emergency contact through the Dhaka central control room; not a local station location.",
+    "source_url": "https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89",
+    "last_verified": "2026-10-18",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  },
+  {
+    "institution_id": "BD-NATIONAL-999",
+    "name": "Bangladesh National Emergency Service",
+    "record_kind": "dispatch",
+    "city": null,
+    "coverage": "Bangladesh",
+    "area": null,
+    "address": null,
+    "latitude": null,
+    "longitude": null,
+    "service_types": [
+      "emergency_dispatch"
+    ],
+    "contacts": [
+      {
+        "label": "National emergency hotline",
+        "phone": "999",
+        "source_url": "https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89"
+      }
+    ],
+    "description": "National contact for police, fire-service and ambulance assistance; not a hospital location.",
+    "source_url": "https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89",
+    "last_verified": "2026-10-18",
+    "verification_method": "official_website_review",
+    "availability_status": "unknown"
+  }
+]
